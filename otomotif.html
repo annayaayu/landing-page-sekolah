@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jurusan Otomotif</title>
+
+<link href="bootstrap/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+<style>
+  .hero {
+    background-image: url("image/otomotif.jpg");
+    background-size: cover;
+    background-position: center;
+    min-height: 30vh;
+  }
+
+  .overlay {
+    background:linear-gradient(#1e27a787, rgba(93, 93, 110, 0.557));
+    min-height: 30vh;
+  }
+
+  .icon-bg1 {
+    background-color: rgb(204, 226, 241);
+    padding: 15px;
+    border-radius: 10px;
+    height: 80px;
+  }
+
+  .icon-bg2 {
+    background-color: rgb(191, 243, 204);
+    padding: 15px;
+    border-radius: 10px;
+    height: 80px;
+  }
+</style>
+</head>
+<body class="bg-light" style="padding-top:70px;">
+<!-- Navbar -->
+    <nav class="navbar fixed-top mb-5" style="background-color: rgb(29, 29, 125);">
+        <div class="container-fluid">
+           <a class="navbar-brand text-white fw-bold" href="#">
+           <img src="image/logosmkn.png" alt="Logo" width="50" class="d-inline-block align-text-center "> TUNAS BANGSA
+           </a> 
+           <ul class="nav justify-content-end">
+            <li class="nav-item">
+                <a href="index.html" class="nav-link text-white active" aria-current="page">Beranda</a>
+            </li>
+            <li class="nav-item">
+                <a href="index.html#visimisi" class="nav-link text-white">Visi Misi</a>
+            </li>
+            <li class="nav-item">
+                <a href="index.html#tabel" class="nav-link text-white">Data Siswa</a>
+            </li>
+            <li class="nav-item">
+              <div class="dropdown">
+                  <button class="btn dropdown-toggle text-white" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                      Jurusan
+                  </button>
+                  <ul class="dropdown-menu">
+                      <li><a href="tkj.html" class="dropdown-item">TJKT</a></li>
+                      <li><a href="pplg.html" class="dropdown-item">PPLG</a></li>
+                      <li><a href="otomotif.html" class="dropdown-item">OTOMOTIF</a></li>
+                      <li><a href="tataboga.html" class="dropdown-item">Tata Boga</a></li>
+                      <li><a href="tatabusana.html" class="dropdown-item">Tata Busana</a></li>
+                      <hr />
+                      <li><a href="index.html#jurusan" class="dropdown-item">Lihat Semua</a></li>
+                  </ul>
+              </div>           
+            </li>
+          </ul>
+        </div>
+    </nav>
+
+
+  <!-- Header -->
+   <div class="hero">
+    <div class="overlay">
+      <section class="text-white text-center p-5" >
+       <div class="container">
+        <h2 class="fw-bold">TEKNIK OTOMOTIF</h2>
+        <p>
+          Jurusan yang mempelajari perawatan, perbaikan, dan teknologi kendaraan
+          bermotor agar siap bekerja di industri otomotif.
+        </p>
+       </div>
+      </section>
+    </div>
+   </div>
+  </section> 
+
+<!-- Content -->
+<div class="container mt-5">
+  <div class="row">
+    <!-- Kiri -->
+    <div class="col-md-8">
+      <div class="card shadow-sm p-4">
+        <h4 class="fw-bold">Menjadi Teknisi Otomotif Profesional</h4>
+        <p>
+        Teknik Otomotif merupakan program keahlian yang mempelajari
+        sistem kerja kendaraan bermotor, mulai dari mesin,
+        sistem kelistrikan, hingga perawatan dan perbaikan kendaraan.
+        </p>
+        <div class="col d-flex drow mt-4">
+          <i class="bi bi-gear me-3 text-primary icon-bg1" style="font-size: 30px;"></i>
+          <div class="col-md-5">
+            <h5 class="fw-bold">Perawatan Mesin</h5>
+            <p>
+            Mempelajari cara merawat dan memperbaiki mesin kendaraan
+            agar tetap bekerja dengan optimal.
+            </p>
+          </div>
+          <i class="bi bi-speedometer2 me-3 text-success icon-bg2" style="font-size: 30px;"></i>
+          <div class="col-md-6">
+            <h5 class="fw-bold">Sistem Kelistrikan</h5>
+            <p>
+            Memahami sistem kelistrikan<br>kendaraan seperti starter, lampu, aki,<br>dan sistem pengapian.
+            </p>
+          </div>
+        </div>
+        <hr>
+        <h5 class="fw-bold mt-3">Fasilitas Unggulan</h5>
+        <ul class="list-group list-group-flush">
+          <li class="list-group-item d-flex justify-content-between">
+            Bengkel Praktik Otomotif
+            <span class="badge bg-primary">2 Bengkel</span>
+          </li>
+
+          <li class="list-group-item d-flex justify-content-between">
+            Peralatan Servis Lengkap
+            <span class="badge bg-success">Standar Industri</span>
+          </li>
+
+          <li class="list-group-item d-flex justify-content-between">
+            Kerja Sama Industri
+            <span class="badge bg-info">Astra / Honda</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+
+    <!-- Kanan -->
+    <div class="col-md-4">
+      <div class="card shadow-sm">
+        <div class="card-header bg-dark text-white text-center">
+          Status Pendaftaran
+        </div>
+        <div class="card-body">
+          <p>Kuota Terisi</p>
+          <div class="progress mb-3">
+            <div class="progress-bar bg-primary" style="width:90%">90%</div>
+          </div>
+          <button class="btn btn-primary w-100">Daftar Sekarang</button>
+          <a href="index.html" class="btn btn-light w-100 mt-2"><i class="bi bi-arrow-left"></i>
+             Kembali
+          </a>
+        </div>
+      </div>
+
+      <div class="card shadow-sm mt-4">
+         <img src="image/otomotif.jpg" class="card-img-top">
+          <div class="card-body">
+            <p class="small">
+            "Belajar di jurusan Otomotif membuat saya lebih memahami
+            dunia kendaraan dan siap bekerja di bengkel profesional."
+            </p>
+            <b>- Budi, Alumni 2024</b>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- Footer -->
+<footer class="text-white text-center p-3 mt-5" style="background-color: rgb(29, 29, 125);">© 2026 TUNAS BANGSA. Seluruh Hak Cipta Dilindungi.</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
